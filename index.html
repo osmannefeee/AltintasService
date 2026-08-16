@@ -1,240 +1,25 @@
 <!DOCTYPE html>
-<<<<<<< HEAD
-<html lang="tr" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Altıntaş Service | Başakşehir, Altınşehir Oto Servis ve Oto Tamir</title>
-    <meta name="description" content="Başakşehir, Altınşehir ve Güvercintepe bölgelerinde premium oto tamir, mekanik bakım, ağır bakım ve profesyonel oto servis hizmetleri. Altıntaş Service ile aracınız güvende. Hemen randevu alın!">
-    <meta name="keywords" content="oto tamir, oto servis, Başakşehir oto tamir, Altınşehir oto servis, Güvercintepe oto bakım, Başakşehir oto servis, mekanik bakım, periyodik bakım, Altıntaş Service">
-    
-    <!-- Open Graph / Social SEO -->
-    <meta property="og:title" content="Altıntaş Service | Premium Oto Servis ve Tamir Merkezi">
-    <meta property="og:description" content="Başakşehir ve Altınşehir'in en güvenilir oto tamir ve bakım servisi. Aracınız emin ellerde.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://altintasservis.com/">
-    
-    <!-- Local Business Schema Markup for Google -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "AutoRepair",
-      "name": "Altıntaş Service",
-      "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2074",
-      "description": "Başakşehir, Altınşehir ve Güvercintepe bölgelerine hizmet veren premium oto servis ve tamir merkezi.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Altınşehir, İstiklal Cd. no:3",
-        "addressLocality": "Başakşehir",
-        "addressRegion": "İstanbul",
-        "postalCode": "34494",
-        "addressCountry": "TR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 41.0667, 
-        "longitude": 28.7667 
-      },
-      "telephone": "+905339679449",
-      "priceRange": "$$",
-      "openingHours": "Mo-Sa 09:00-19:00"
-    }
-    </script>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <!-- Tailwind Configuration -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Outfit', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    },
-                    colors: {
-                        dark: {
-                            900: '#0a0a0a',
-                            800: '#171717',
-                            700: '#262626',
-                        },
-                        gold: {
-                            400: '#facc15',
-                            500: '#eab308',
-                            600: '#ca8a04',
-                        }
-                    },
-                    backgroundImage: {
-                        'hero-pattern': "linear-gradient(to right bottom, rgba(10, 10, 10, 0.9), rgba(10, 10, 10, 0.7)), url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2074&auto=format&fit=crop')",
-                        'stats-pattern': "linear-gradient(to right, rgba(234, 179, 8, 0.9), rgba(202, 138, 4, 0.9)), url('https://images.unsplash.com/photo-1632707255167-27b92f99ff9f?q=80&w=2072&auto=format&fit=crop')",
-                    }
-                }
-            }
-        }
-    </script>
-
-    <!-- Custom CSS for additional animations and styling -->
-    <style>
-        body {
-            background-color: #0a0a0a;
-            color: #f3f4f6;
-        }
-
-        /* Smooth reveal animation for elements */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease-out;
-        }
-        
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Glowing text effect */
-        .text-glow {
-            text-shadow: 0 0 10px rgba(234, 179, 8, 0.5);
-        }
-
-        /* Service Card Hover Effect */
-        .service-card {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 25px -5px rgba(234, 179, 8, 0.1), 0 10px 10px -5px rgba(234, 179, 8, 0.04);
-            border-color: #eab308;
-        }
-        .service-icon-wrapper {
-            transition: all 0.4s ease;
-        }
-        .service-card:hover .service-icon-wrapper {
-            background-color: #eab308;
-            color: #0a0a0a;
-            transform: scale(1.1);
-        }
-
-        /* Animated background gradient */
-        .bg-animated-gradient {
-            background: linear-gradient(-45deg, #0a0a0a, #171717, #262626, #1c1917);
-            background-size: 400% 400%;
-            animation: gradientBG 15s ease infinite;
-        }
-        @keyframes gradientBG {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0a0a0a;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #eab308;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #ca8a04;
-        }
-
-        /* Mobile Menu Transitions */
-        #mobile-menu {
-            transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
-            max-height: 0;
-            opacity: 0;
-            overflow: hidden;
-        }
-        #mobile-menu.open {
-            max-height: 400px;
-            opacity: 1;
-        }
-    </style>
-</head>
-<body class="antialiased overflow-x-hidden">
-
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
-        <div class="absolute inset-0 bg-dark-900/80 backdrop-blur-md border-b border-white/10 shadow-lg"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <div class="flex justify-between items-center h-24">
-                <!-- Logo -->
-                <div class="flex-shrink-0 flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-gold-500 flex items-center justify-center text-dark-900 font-bold text-xl shadow-[0_0_15px_rgba(234,179,8,0.5)]">
-                        AS
-                    </div>
-                    <a href="#" class="font-serif text-2xl font-bold tracking-wider text-white">
-                        ALTINTAŞ<span class="text-gold-500">SERVICE</span>
-                    </a>
-                </div>
-
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#home" class="text-gray-300 hover:text-gold-500 transition-colors font-medium text-sm tracking-wide">Ana Sayfa</a>
-                    <a href="#about" class="text-gray-300 hover:text-gold-500 transition-colors font-medium text-sm tracking-wide">Kurumsal</a>
-                    <a href="#services" class="text-gray-300 hover:text-gold-500 transition-colors font-medium text-sm tracking-wide">Hizmetler</a>
-                    <a href="#contact" class="text-gray-300 hover:text-gold-500 transition-colors font-medium text-sm tracking-wide">İletişim</a>
-                    <a href="#contact" class="group relative px-6 py-2.5 font-semibold text-dark-900 bg-gold-500 rounded-full overflow-hidden shadow-[0_0_15px_rgba(234,179,8,0.3)] transition-all hover:scale-105">
-                        <span class="relative z-10 flex items-center gap-2">
-                            <i class="fa-solid fa-calendar-check"></i> Randevu Al
-                        </span>
-                        <div class="absolute inset-0 h-full w-full bg-white/20 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-button" class="text-gray-300 hover:text-white focus:outline-none">
-                        <i class="fa-solid fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="md:hidden bg-dark-800/95 backdrop-blur-xl border-b border-white/10 absolute w-full left-0">
-            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
-                <a href="#home" class="mobile-link block w-full text-center px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-white/5 rounded-lg transition-all">Ana Sayfa</a>
-                <a href="#about" class="mobile-link block w-full text-center px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-white/5 rounded-lg transition-all">Kurumsal</a>
-                <a href="#services" class="mobile-link block w-full text-center px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-white/5 rounded-lg transition-all">Hizmetler</a>
-                <a href="#contact" class="mobile-link block w-full text-center px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-500 hover:bg-white/5 rounded-lg transition-all">İletişim</a>
-                <a href="#contact" class="mobile-link mt-4 block w-[80%] text-center px-6 py-3 font-semibold text-dark-900 bg-gold-500 rounded-full shadow-lg">
-                    <i class="fa-solid fa-calendar-check mr-2"></i> Randevu Al
-                </a>
-=======
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="iK4ZdCNpUbgRiX2cq0k-nYbkdba07A-B-Mx_IvpyADs" /> 
     <title>Altıntaş Service | Premium Oto Bakım</title>
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <!-- CSS Dosyası Buraya Bağlanır (Head İçinde) -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar">
+    <nav class="navbar" id="navbar">
         <div class="container nav-container">
             <a href="#" class="logo">
                 <i class="fas fa-cogs gold-icon"></i> ALTINTAŞ<span class="gold-text">SERVICE</span>
@@ -243,342 +28,56 @@
                 <li><a href="#home">Ana Sayfa</a></li>
                 <li><a href="#about">Kurumsal</a></li>
                 <li><a href="#services">Hizmetler</a></li>
-                <li><a href="#gallery">Galeri</a></li>
+                
                 <li><a href="#contact" class="btn-appointment">Randevu Al</a></li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
->>>>>>> 579bdf9d9e9fb1e79386ae851677edae58a17f78
             </div>
         </div>
     </nav>
 
-<<<<<<< HEAD
-    <!-- Hero Section -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-no-repeat bg-fixed pt-20">
-        <!-- Subtle Animated Overlay -->
-        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-dark-900/50 to-dark-900 pointer-events-none"></div>
-        
-        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto" data-aos="zoom-in" data-aos-duration="1500">
-            <span class="inline-block py-1 px-4 rounded-full bg-white/10 border border-white/20 text-gold-400 text-sm font-semibold tracking-widest uppercase mb-6 backdrop-blur-sm">
-                Altıntaş Service
-            </span>
-            <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight">
-                Aracınız İçin <br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-gold-600 text-glow">PREMIUM OTO SERVİS</span>
-            </h1>
-            <p class="mt-4 text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto font-light leading-relaxed mb-10">
-                <strong>Başakşehir, Altınşehir ve Güvercintepe'nin</strong> en güvenilir oto tamir merkezi. Mekanik bakım, ağır bakım ve muayene hazırlık süreçlerinde kusursuz hizmet.
-            </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
-                <a href="#services" class="px-8 py-4 rounded-full bg-gold-500 text-dark-900 font-bold text-lg hover:bg-gold-400 transition-all shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:shadow-[0_0_30px_rgba(234,179,8,0.6)] transform hover:-translate-y-1">
-                    Hizmetlerimiz
-                </a>
-                <a href="#contact" class="px-8 py-4 rounded-full bg-transparent border-2 border-white/30 text-white font-bold text-lg hover:bg-white/10 hover:border-white transition-all backdrop-blur-sm">
-                    <i class="fa-solid fa-calendar-check mr-2"></i> Randevu Al
-                </a>
-            </div>
-        </div>
-
-        <!-- Scroll Down Indicator -->
-        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <a href="#about" class="text-white/50 hover:text-gold-500 transition-colors">
-                <i class="fa-solid fa-chevron-down text-3xl"></i>
-            </a>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="py-20 relative bg-stats-pattern bg-cover bg-center bg-fixed">
-        <!-- Overlay -->
-        <div class="absolute inset-0 bg-dark-900/90 mix-blend-multiply"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 relative z-10">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center divide-y md:divide-y-0 md:divide-x divide-white/10">
-                
-                <div class="p-6" data-aos="fade-up" data-aos-delay="0">
-                    <div class="text-gold-500 text-4xl mb-4"><i class="fa-solid fa-face-smile"></i></div>
-                    <div class="text-5xl font-bold text-white mb-2 counter" data-target="1500">0</div>
-                    <div class="text-gray-400 text-lg uppercase tracking-wider font-semibold">+ Mutlu Müşteri</div>
-                </div>
-                
-                <div class="p-6 pt-10 md:pt-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="text-gold-500 text-4xl mb-4"><i class="fa-solid fa-wrench"></i></div>
-                    <div class="text-5xl font-bold text-white mb-2 counter" data-target="3200">0</div>
-                    <div class="text-gray-400 text-lg uppercase tracking-wider font-semibold">+ Tamamlanan İşlem</div>
-                </div>
-                
-                <div class="p-6 pt-10 md:pt-6" data-aos="fade-up" data-aos-delay="400">
-                    <div class="text-gold-500 text-4xl mb-4"><i class="fa-solid fa-award"></i></div>
-                    <div class="text-5xl font-bold text-white mb-2 counter" data-target="15">0</div>
-                    <div class="text-gray-400 text-lg uppercase tracking-wider font-semibold">+ Yıllık Tecrübe</div>
-                </div>
-
-=======
     <section id="home" class="hero">
         <div class="overlay"></div>
+        <!-- Partikül animasyonu için container -->
+        <div class="particles-container" id="particles"></div>
+        
         <div class="hero-content">
             <h2 class="animate-up">Aracınız İçin</h2>
             <h1 class="animate-up delay-1">PREMIUM DOKUNUŞ</h1>
-            <p class="animate-up delay-2">Mekanik bakım, ağır bakım ve muayene hazırlık süreçlerinde kusursuz hizmet.</p>
+            <p class="animate-up delay-2">Mekanik bakım, ağır bakım ve muayene hazırlık süreçlerinde kusursuz ve garantili hizmet.</p>
             <div class="hero-btns animate-up delay-3">
                 <a href="#services" class="btn-gold">Hizmetlerimiz</a>
-                <a href="tel:+90 533 967 94 49" class="btn-transparent"><i class="fas fa-phone-alt"></i> Hemen Ara</a>
->>>>>>> 579bdf9d9e9fb1e79386ae851677edae58a17f78
+                <a href="tel:+905339679449" class="btn-transparent"><i class="fas fa-phone-alt"></i> Hemen Ara</a>
             </div>
         </div>
     </section>
 
-<<<<<<< HEAD
-    <!-- Services Section -->
-    <section id="services" class="py-24 bg-dark-900 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h4 class="text-gold-500 font-semibold tracking-widest uppercase mb-2">Uzmanlık Alanlarımız</h4>
-                <h2 class="text-4xl md:text-5xl font-serif font-bold text-white">Hizmetlerimiz</h2>
-                <div class="w-24 h-1 bg-gold-500 mx-auto mt-6 rounded-full"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Service 1 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-cogs"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Tüm Bakım Onarım</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Mekanik, elektrik ve elektronik tüm arızaların tespiti ve orijinal parçalarla garantili onarımı. En son teknoloji teşhis cihazları kullanıyoruz.</p>
-                    <a href="#contact" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-oil-can"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Periyodik Bakım</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Motor yağı, hava-polen filtreleri ve sıvı değişimleriyle aracınızın performansını koruyun. Üretici standartlarına uygun bakım planı.</p>
-                    <a href="#contact" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="300">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-car-burst"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Ağır Bakım</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Triger seti, baskı balata, zincir değişimi ve motor revizyonu gibi kritik işlemler. Uzman kadromuzla güvenli ve uzun ömürlü çözümler.</p>
-                    <a href="#contact" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="400">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-clipboard-check"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Muayene Hazırlık</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">TÜVTÜRK standartlarına uygun ön kontrol, fren testi ve far ayarı ile muayeneden tek seferde geçin. Stresi bize bırakın.</p>
-                    <a href="#contact" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-                
-                <!-- Service 5 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="500">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-engine"></i> <!-- Assuming font-awesome pro or using a different free icon if engine isn't available, fallback to car -->
-                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.--><path d="M211.2 26.6C217.4 10.4 233 0 250.3 0h11.4c17.3 0 32.9 10.4 39.1 26.6l32 85.3 54.4-14.6c16.3-4.4 33.6 3.1 41.6 17.9l12 22.2c7.9 14.6 4.9 33-7.5 44.3l-41.9 38 41.9 38c12.4 11.3 15.4 29.7 7.5 44.3l-12 22.2c-7.9 14.8-25.2 22.3-41.6 17.9l-54.4-14.6-32 85.3c-6.1 16.3-21.7 26.6-39.1 26.6h-11.4c-17.3 0-32.9-10.4-39.1-26.6l-32-85.3-54.4 14.6c-16.3 4.4-33.6-3.1-41.6-17.9l-12-22.2c-7.9-14.6-4.9-33 7.5-44.3l41.9-38-41.9-38c-12.4-11.3-15.4-29.7-7.5-44.3l12-22.2c7.9-14.8 25.2-22.3 41.6-17.9l54.4 14.6 32-85.3zM256 320a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Motor Bakımı</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Motorunuzun kalbini koruyoruz. Kompresyon testleri, enjektör temizliği ve detaylı motor check-up işlemleri ile maksimum güç.</p>
-                    <a href="#contact" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-oil-can"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Periyodik Bakım</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Motor yağı, hava-polen filtreleri ve sıvı değişimleriyle aracınızın performansını koruyun. Üretici standartlarına uygun bakım planı.</p>
-                    <a href="tel:+905339679449" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="300">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-car-burst"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Ağır Bakım</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Triger seti, baskı balata, zincir değişimi ve motor revizyonu gibi kritik işlemler. Uzman kadromuzla güvenli ve uzun ömürlü çözümler.</p>
-                    <a href="tel:+905339679449" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="400">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-clipboard-check"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Muayene Hazırlık</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">TÜVTÜRK standartlarına uygun ön kontrol, fren testi ve far ayarı ile muayeneden tek seferde geçin. Stresi bize bırakın.</p>
-                    <a href="tel:+905339679449" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-                
-                <!-- Service 5 -->
-                <div class="service-card bg-dark-800 rounded-2xl p-8 border border-white/5 relative overflow-hidden group" data-aos="fade-up" data-aos-delay="500">
-                    <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/5 rounded-bl-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                    <div class="service-icon-wrapper w-16 h-16 rounded-xl bg-dark-700 flex items-center justify-center text-3xl text-gold-500 mb-6 border border-white/5 shadow-lg">
-                        <i class="fa-solid fa-engine"></i> <!-- Assuming font-awesome pro or using a different free icon if engine isn't available, fallback to car -->
-                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.--><path d="M211.2 26.6C217.4 10.4 233 0 250.3 0h11.4c17.3 0 32.9 10.4 39.1 26.6l32 85.3 54.4-14.6c16.3-4.4 33.6 3.1 41.6 17.9l12 22.2c7.9 14.6 4.9 33-7.5 44.3l-41.9 38 41.9 38c12.4 11.3 15.4 29.7 7.5 44.3l-12 22.2c-7.9 14.8-25.2 22.3-41.6 17.9l-54.4-14.6-32 85.3c-6.1 16.3-21.7 26.6-39.1 26.6h-11.4c-17.3 0-32.9-10.4-39.1-26.6l-32-85.3-54.4 14.6c-16.3 4.4-33.6-3.1-41.6-17.9l-12-22.2c-7.9-14.6-4.9-33 7.5-44.3l41.9-38-41.9-38c-12.4-11.3-15.4-29.7-7.5-44.3l12-22.2c7.9-14.8 25.2-22.3 41.6-17.9l54.4 14.6 32-85.3zM256 320a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Motor Bakımı</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">Motorunuzun kalbini koruyoruz. Kompresyon testleri, enjektör temizliği ve detaylı motor check-up işlemleri ile maksimum güç.</p>
-                    <a href="tel:+905339679449" class="inline-flex items-center text-gold-500 font-semibold hover:text-gold-400 transition-colors">
-                        Bilgi Al <i class="fa-solid fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                 <!-- Contact CTA Card -->
-                 <div class="bg-gradient-to-br from-gold-500 to-gold-700 rounded-2xl p-8 relative overflow-hidden flex flex-col justify-center items-center text-center" data-aos="fade-up" data-aos-delay="600">
-                    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
-                    <div class="relative z-10">
-                        <i class="fa-solid fa-calendar-plus text-5xl text-dark-900 mb-4 opacity-80"></i>
-                        <h3 class="text-2xl font-bold text-dark-900 mb-2">Randevunuzu Hemen Oluşturun</h3>
-                        <p class="text-dark-800 font-medium mb-6">Uzman ekibimizle tanışmak ve aracınıza özel çözümler için iletişim formuna gidin.</p>
-                        <a href="#contact" class="inline-block px-8 py-3 bg-dark-900 text-gold-500 font-bold rounded-full hover:bg-dark-800 transition-colors shadow-xl">
-                            Randevu Al
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- About / Why Us Section -->
-    <section id="about" class="py-24 bg-dark-800 relative overflow-hidden">
-        
-        <!-- Decorative elements -->
-        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-            <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-gold-500/5 rounded-full blur-3xl"></div>
-            <div class="absolute -bottom-[20%] -right-[10%] w-[50%] h-[50%] bg-gold-500/5 rounded-full blur-3xl"></div>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="flex flex-col lg:flex-row items-center gap-16">
-                
-                <!-- Image Side -->
-                <div class="w-full lg:w-1/2 relative" data-aos="fade-right">
-                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
-                        <!-- Pseudo-image placeholder related to mechanics -->
-                        <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?q=80&w=2070&auto=format&fit=crop" alt="Altıntaş Service Usta" class="w-full h-[500px] object-cover transition-transform duration-700 hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent"></div>
-                    </div>
-                    <!-- Floating Badge -->
-                    <div class="absolute -bottom-6 -right-6 bg-dark-900 border border-gold-500/30 p-6 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.5)] hidden md:block">
-                        <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center text-dark-900 text-2xl">
-                                <i class="fa-solid fa-star"></i>
-                            </div>
-                            <div>
-                                <div class="text-white font-bold text-xl">Premium</div>
-                                <div class="text-gold-500 text-sm font-semibold uppercase tracking-wider">Hizmet Kalitesi</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Content Side -->
-                <div class="w-full lg:w-1/2" data-aos="fade-left">
-                    <h4 class="text-gold-500 font-semibold tracking-widest uppercase mb-2">Neden Altıntaş Service?</h4>
-                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6">Aracınız Emin Ellerde</h2>
-                    <p class="text-gray-300 text-lg leading-relaxed mb-8">
-                        Altıntaş Service olarak, sadece bir tamirhane değil, aracınızın değerini koruyan, performansını artıran bir merkeziz. Yılların verdiği tecrübe ve modern teknoloji ile aracınıza hak ettiği premium dokunuşu yapıyoruz.
-                    </p>
-
-                    <div class="space-y-6">
-                        <!-- Feature 1 -->
-                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10 cursor-default">
-                            <div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-500 border border-gold-500/20">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-xl font-bold text-white mb-1">Garantili İşçilik ve Parça</h4>
-                                <p class="text-gray-400 text-sm">Kullanılan tüm yedek parçalar ve yapılan işçilik garantimiz altındadır. Sürprizlerle karşılaşmazsınız.</p>
-                            </div>
-                        </div>
-
-                        <!-- Feature 2 -->
-                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10 cursor-default">
-                            <div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-500 border border-gold-500/20">
-                                <i class="fa-solid fa-magnifying-glass"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-xl font-bold text-white mb-1">Muayene Öncesi Check-Up</h4>
-                                <p class="text-gray-400 text-sm">Aracınızı TÜVTÜRK standartlarına göre en ince ayrıntısına kadar inceler, eksiklerini gideririz.</p>
-                            </div>
-                        </div>
-
-                        <!-- Feature 3 -->
-                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10 cursor-default">
-                            <div class="mt-1 flex-shrink-0 w-10 h-10 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-500 border border-gold-500/20">
-                                <i class="fa-solid fa-bolt"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-xl font-bold text-white mb-1">Hızlı ve Şeffaf Süreç</h4>
-                                <p class="text-gray-400 text-sm">Zamanınızın değerli olduğunu biliyoruz. İşlemler hakkında sizi anlık bilgilendirir, taahhüt edilen sürede teslim ederiz.</p>
-                            </div>
-                        </div>
-                    </div>
-=======
     <section class="stats">
         <div class="container stat-grid">
-            <div class="stat-item">
+            <div class="stat-item reveal">
                 <i class="fas fa-car"></i>
-                <h3 class="counter" data-target="100">0</h3>
+                <h3 class="counter" data-target="1500">0</h3>
                 <p>Mutlu Müşteri</p>
             </div>
-            <div class="stat-item">
+            <div class="stat-item reveal delay-1">
                 <i class="fas fa-wrench"></i>
-                <h3 class="counter" data-target="350">0</h3>
+                <h3 class="counter" data-target="3500">0</h3>
                 <p>Tamamlanan İşlem</p>
             </div>
-            <div class="stat-item">
+            <div class="stat-item reveal delay-2">
                 <i class="fas fa-award"></i>
-                <h3 class="counter" data-target="5">0</h3>
+                <h3 class="counter" data-target="15">0</h3>
                 <p>Yıllık Tecrübe</p>
             </div>
         </div>
     </section>
 
-    <section id="services" class="section dark-section">
+    <section id="services" class="section">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header reveal">
                 <span class="sub-title">UZMANLIK ALANLARIMIZ</span>
                 <h2>Hizmetlerimiz</h2>
                 <div class="line"></div>
@@ -590,7 +89,7 @@
                         <i class="fas fa-tools"></i>
                     </div>
                     <h3>Tüm Bakım Onarım</h3>
-                    <p>Mekanik, elektrik ve elektronik tüm arızaların tespiti ve orijinal parçalarla garantili onarımı.</p>
+                    <p>Mekanik, elektrik ve elektronik tüm arızaların son teknoloji cihazlarla tespiti ve orijinal parçalarla garantili onarımı.</p>
                     <a href="#contact" class="read-more">Bilgi Al <i class="fas fa-arrow-right"></i></a>
                 </div>
 
@@ -599,7 +98,7 @@
                         <i class="fas fa-oil-can"></i>
                     </div>
                     <h3>Periyodik Bakım</h3>
-                    <p>Motor yağı, hava-polen filtreleri ve sıvı değişimleriyle aracınızın performansını koruyun.</p>
+                    <p>Motor yağı, hava-polen filtreleri ve sıvı değişimleriyle aracınızın performansını koruyun ve ömrünü uzatın.</p>
                     <a href="#contact" class="read-more">Bilgi Al <i class="fas fa-arrow-right"></i></a>
                 </div>
 
@@ -608,7 +107,7 @@
                         <i class="fas fa-cogs"></i>
                     </div>
                     <h3>Ağır Bakım</h3>
-                    <p>Triger seti, baskı balata, zincir değişimi ve motor revizyonu gibi kritik işlemler.</p>
+                    <p>Triger seti, baskı balata, zincir değişimi ve motor revizyonu gibi uzmanlık gerektiren kritik işlemler.</p>
                     <a href="#contact" class="read-more">Bilgi Al <i class="fas fa-arrow-right"></i></a>
                 </div>
 
@@ -617,311 +116,26 @@
                         <i class="fas fa-clipboard-check"></i>
                     </div>
                     <h3>Muayene Hazırlık</h3>
-                    <p>TÜVTÜRK standartlarına uygun ön kontrol, fren testi ve far ayarı ile muayeneden tek seferde geçin.</p>
+                    <p>TÜVTÜRK standartlarına uygun ön kontrol, fren testi ve far ayarı ile muayeneden tek seferde ve sorunsuz geçin.</p>
                     <a href="#contact" class="read-more">Bilgi Al <i class="fas fa-arrow-right"></i></a>
->>>>>>> 579bdf9d9e9fb1e79386ae851677edae58a17f78
                 </div>
             </div>
         </div>
     </section>
 
-<<<<<<< HEAD
-    <!-- CTA Banner -->
-    <section class="py-16 bg-animated-gradient border-y border-gold-500/20">
-        <div class="max-w-4xl mx-auto px-4 text-center" data-aos="zoom-in">
-            <h2 class="text-3xl md:text-4xl font-serif font-bold text-white mb-4">Aracınızın Performansını Zirveye Taşıyoruz.</h2>
-            <p class="text-gray-300 mb-8 text-lg">Başakşehir oto tamir ve bakım uzmanı ekibimizle tanışmak, aracınıza özel çözümler üretmek için hemen randevu oluşturun.</p>
-            <a href="#contact" class="inline-flex items-center justify-center px-10 py-4 font-bold text-dark-900 bg-gold-500 rounded-full hover:bg-white hover:text-dark-900 transition-all duration-300 shadow-[0_0_20px_rgba(234,179,8,0.3)] transform hover:scale-105">
-                <i class="fa-solid fa-calendar-check mr-2 text-xl"></i> Randevu Al
-            </a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 bg-dark-900 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h4 class="text-gold-500 font-semibold tracking-widest uppercase mb-2">Bize Ulaşın</h4>
-                <h2 class="text-4xl md:text-5xl font-serif font-bold text-white">İletişim</h2>
-                <div class="w-24 h-1 bg-gold-500 mx-auto mt-6 rounded-full"></div>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                
-                <!-- Contact Info -->
-                <div class="bg-dark-800 p-8 md:p-12 rounded-2xl border border-white/5 shadow-xl" data-aos="fade-right">
-                    <h3 class="text-2xl font-bold text-white mb-8 border-b border-white/10 pb-4">İletişim Bilgilerimiz</h3>
-                    
-                    <div class="space-y-8">
-                        <div class="flex items-start group cursor-pointer" onclick="copyToClipboard('+905339679449', 'Telefon numarası kopyalandı!')">
-                            <div class="w-12 h-12 rounded-full bg-dark-700 flex items-center justify-center text-gold-500 text-xl flex-shrink-0 group-hover:bg-gold-500 group-hover:text-dark-900 transition-colors">
-                                <i class="fa-solid fa-phone"></i>
-                            </div>
-                            <div class="ml-6">
-                                <p class="text-sm text-gray-400 font-semibold uppercase tracking-wider mb-1">Telefon</p>
-                                <p class="text-xl text-white font-medium">+90 533 967 94 49</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start group cursor-pointer" onclick="copyToClipboard('Ozguraltintas490@icloud.com', 'E-posta adresi kopyalandı!')">
-                            <div class="w-12 h-12 rounded-full bg-dark-700 flex items-center justify-center text-gold-500 text-xl flex-shrink-0 group-hover:bg-gold-500 group-hover:text-dark-900 transition-colors">
-                                <i class="fa-solid fa-envelope"></i>
-                            </div>
-                            <div class="ml-6">
-                                <p class="text-sm text-gray-400 font-semibold uppercase tracking-wider mb-1">E-Posta</p>
-                                <p class="text-lg text-white font-medium break-all">Ozguraltintas490@icloud.com</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start group">
-                            <div class="w-12 h-12 rounded-full bg-dark-700 flex items-center justify-center text-gold-500 text-xl flex-shrink-0 group-hover:bg-gold-500 group-hover:text-dark-900 transition-colors">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <div class="ml-6">
-                                <p class="text-sm text-gray-400 font-semibold uppercase tracking-wider mb-1">Adres</p>
-                                <p class="text-lg text-white font-medium leading-relaxed">
-                                    Altınşehir, İstiklal Cd. no:3,<br>
-                                    34494 Başakşehir / İstanbul
-                                </p>
-                                <p class="text-sm text-gray-500 mt-2 italic">
-                                    * Altınşehir, Güvercintepe ve Kayaşehir bölgelerine servisimiz çok yakındır.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Map (Placeholder for actual Google Maps embed) -->
-                <div class="rounded-2xl overflow-hidden border border-white/5 shadow-xl h-[400px] lg:h-auto min-h-[400px] relative group" data-aos="fade-left">
-                     <!-- This is a decorative map placeholder. In a real scenario, put an iframe here -->
-                     <div class="absolute inset-0 bg-dark-800 flex flex-col items-center justify-center p-8 text-center border border-white/5">
-                         <div class="w-20 h-20 bg-dark-700 rounded-full flex items-center justify-center text-4xl text-gray-500 mb-4 group-hover:text-gold-500 transition-colors duration-500">
-                             <i class="fa-solid fa-map-location-dot"></i>
-                         </div>
-                         <h3 class="text-xl font-bold text-white mb-2">Başakşehir / İstanbul</h3>
-                         <p class="text-gray-400 mb-6">Altınşehir, İstiklal Cd. no:3</p>
-                         <a href="https://maps.google.com/?q=Altınşehir,+İstiklal+Cd.+no:3,+34494+Başakşehir/İstanbul" target="_blank" class="px-6 py-2 border border-gold-500 text-gold-500 rounded-full hover:bg-gold-500 hover:text-dark-900 transition-colors">
-                             Haritada Aç <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-sm"></i>
-                         </a>
-                     </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark-950 border-t border-white/5 pt-16 pb-8 bg-[#050505]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
-                
-                <!-- Brand -->
-                <div class="col-span-1 md:col-span-1">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="w-8 h-8 rounded-full bg-gold-500 flex items-center justify-center text-dark-900 font-bold text-sm">
-                            AS
-                        </div>
-                        <span class="font-serif text-xl font-bold tracking-wider text-white">
-                            ALTINTAŞ<span class="text-gold-500">SERVICE</span>
-                        </span>
-                    </div>
-                    <p class="text-gray-400 text-sm leading-relaxed pr-4">
-                        Aracınızın performansını zirveye taşıyan, güvenilir ve garantili premium oto bakım merkezi. Yola güvenle devam edin.
-                    </p>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="col-span-1">
-                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm border-b border-white/10 pb-2 inline-block">Hızlı Menü</h4>
-                    <ul class="space-y-3">
-                        <li><a href="#home" class="text-gray-400 hover:text-gold-500 transition-colors text-sm"><i class="fa-solid fa-chevron-right text-xs mr-2 text-gold-500/50"></i> Ana Sayfa</a></li>
-                        <li><a href="#about" class="text-gray-400 hover:text-gold-500 transition-colors text-sm"><i class="fa-solid fa-chevron-right text-xs mr-2 text-gold-500/50"></i> Kurumsal</a></li>
-                        <li><a href="#services" class="text-gray-400 hover:text-gold-500 transition-colors text-sm"><i class="fa-solid fa-chevron-right text-xs mr-2 text-gold-500/50"></i> Hizmetlerimiz</a></li>
-                        <li><a href="#contact" class="text-gray-400 hover:text-gold-500 transition-colors text-sm"><i class="fa-solid fa-chevron-right text-xs mr-2 text-gold-500/50"></i> İletişim</a></li>
-                    </ul>
-                </div>
-
-                <!-- Services List -->
-                <div class="col-span-1">
-                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm border-b border-white/10 pb-2 inline-block">Hizmetler</h4>
-                    <ul class="space-y-3">
-                        <li class="text-gray-400 text-sm"><i class="fa-solid fa-wrench text-xs mr-2 text-gold-500/50"></i> Tüm Bakım Onarım</li>
-                        <li class="text-gray-400 text-sm"><i class="fa-solid fa-oil-can text-xs mr-2 text-gold-500/50"></i> Periyodik Bakım</li>
-                        <li class="text-gray-400 text-sm"><i class="fa-solid fa-car-burst text-xs mr-2 text-gold-500/50"></i> Ağır Bakım</li>
-                        <li class="text-gray-400 text-sm"><i class="fa-solid fa-clipboard-check text-xs mr-2 text-gold-500/50"></i> Muayene Hazırlık</li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-500 text-sm text-center md:text-left">
-                    &copy; 2026 Altıntaş Service. Tüm hakları saklıdır.
-                </p>
-                <p class="text-gray-600 text-xs">
-                    Developer by Osman Efe Güleç
-                </p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Custom Notification Toast -->
-    <div id="toast" class="fixed bottom-5 right-5 transform translate-y-20 opacity-0 bg-dark-800 border border-gold-500 text-white px-6 py-4 rounded-xl shadow-[0_0_20px_rgba(234,179,8,0.2)] transition-all duration-300 z-50 flex items-center gap-3">
-        <i class="fa-solid fa-circle-check text-gold-500 text-xl"></i>
-        <span id="toast-message" class="font-medium"></span>
-    </div>
-
-    <!-- Scripts -->
-    <script>
-        // Initialize AOS animations
-        AOS.init({
-            once: true,
-            offset: 100,
-            duration: 800,
-            easing: 'ease-out-cubic',
-        });
-
-        // Navbar Scroll Effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('py-0');
-                navbar.querySelector('.h-24').classList.replace('h-24', 'h-20');
-            } else {
-                navbar.classList.remove('py-0');
-                navbar.querySelector('.h-20')?.classList.replace('h-20', 'h-24');
-            }
-        });
-
-        // Mobile Menu Toggle
-        const mobileBtn = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-        
-        function toggleMenu() {
-            if (!mobileMenu || !mobileBtn) return;
-            
-            mobileMenu.classList.toggle('open');
-            
-            const icon = mobileBtn.querySelector('i');
-            if(icon) {
-                if(mobileMenu.classList.contains('open')) {
-                    icon.classList.replace('fa-bars', 'fa-times');
-                } else {
-                    icon.classList.replace('fa-times', 'fa-bars');
-                }
-            }
-        }
-
-        if (mobileBtn) {
-            mobileBtn.addEventListener('click', toggleMenu);
-        }
-        
-        // Close mobile menu when a link is clicked
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                if(mobileMenu.classList.contains('open')) {
-                    toggleMenu();
-                }
-            });
-        });
-
-        // Animated Counter Function
-        const counters = document.querySelectorAll('.counter');
-        const speed = 200; // Lower is slower
-
-        const startCounters = (entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const counter = entry.target;
-                    const updateCount = () => {
-                        const target = +counter.getAttribute('data-target');
-                        const count = +counter.innerText;
-                        
-                        const inc = target / speed;
-
-                        if (count < target) {
-                            counter.innerText = Math.ceil(count + inc);
-                            setTimeout(updateCount, 15);
-                        } else {
-                            counter.innerText = target;
-                        }
-                    };
-                    updateCount();
-                    observer.unobserve(counter); // Only run once
-                }
-            });
-        };
-
-        const counterObserver = new IntersectionObserver(startCounters, {
-            root: null,
-            threshold: 0.5
-        });
-
-        counters.forEach(counter => {
-            counterObserver.observe(counter);
-        });
-
-        // Copy to clipboard function (replacing alert with toast)
-        function copyToClipboard(text, successMessage) {
-            // Using a temporary textarea to ensure maximum compatibility
-            const el = document.createElement('textarea');
-            el.value = text;
-            document.body.appendChild(el);
-            el.select();
-            document.execCommand('copy');
-            document.body.removeChild(el);
-            
-            showToast(successMessage);
-        }
-
-        // Toast Notification System
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            const toastMsg = document.getElementById('toast-message');
-            
-            toastMsg.innerText = message;
-            
-            // Show toast
-            toast.classList.remove('translate-y-20', 'opacity-0');
-            
-            // Hide after 3 seconds
-            setTimeout(() => {
-                toast.classList.add('translate-y-20', 'opacity-0');
-            }, 3000);
-        }
-        
-        // Smooth scrolling for anchor links (fallback/enhancement for css scroll-smooth)
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                if(targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
-                if(targetElement) {
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    </script>
-=======
     <section id="about" class="section split-section">
         <div class="container split-container">
             <div class="split-image reveal">
                 <img src="foto.jpeg" alt="Motor Bakımı">
             </div>
-            <div class="split-content reveal">
+            <div class="split-content reveal delay-1">
                 <span class="sub-title">NEDEN ALTINTAŞ SERVICE?</span>
-                <h2>Aracınız Emin Ellerde</h2>
-                <p>Altıntaş Service olarak, sadece bir tamirhane değil, aracınızın değerini koruyan bir merkeziz.</p>
+                <h2>Aracınız Uzman<br>Ellerde</h2>
+                <p>Altıntaş Service olarak, sadece bir tamirhane değil, aracınızın değerini ve performansını koruyan, güvenilir bir çözüm merkeziz. Son teknoloji ekipmanlarımız ve tecrübeli kadromuzla yanınızdayız.</p>
                 <ul class="features-list">
-                    <li><i class="fas fa-check-circle"></i> Garantili İşçilik ve Parça</li>
-                    <li><i class="fas fa-check-circle"></i> Muayene Öncesi Check-Up</li>
-                    <li><i class="fas fa-check-circle"></i> Hızlı ve Şeffaf Süreç</li>
+                    <li><i class="fas fa-check-circle"></i> %100 Garantili İşçilik ve Orijinal Parça Kullanımı</li>
+                    <li><i class="fas fa-check-circle"></i> Detaylı Bilgisayarlı Arıza Tespiti ve Raporlama</li>
+                    <li><i class="fas fa-check-circle"></i> Hızlı, Güvenilir ve Şeffaf Fiyatlandırma Süreci</li>
                 </ul>
             </div>
         </div>
@@ -929,16 +143,17 @@
 
     <footer id="contact">
         <div class="container footer-content">
-            <div class="footer-col">
+            <div class="footer-col reveal">
                 <h3>Altıntaş<span class="gold-text">Service</span>.</h3>
-                <p>Aracınızın performansını zirveye taşıyoruz.</p>
+                <p>Aracınızın performansını zirveye taşıyoruz. Yılların tecrübesi ve modern teknoloji bir arada.</p>
                 <div class="socials">
-                    <a href="https://www.instagram.com/altintasservice"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/905339679449"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/altintasservice" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/905339679449" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                
                 </div>
             </div>
-            <div class="footer-col">
-                <h3>Hizmetler</h3>
+            <div class="footer-col reveal delay-1">
+                <h3>Hızlı Menü</h3>
                 <ul>
                     <li><a href="#services">Tüm Bakım Onarım</a></li>
                     <li><a href="#services">Periyodik Bakım</a></li>
@@ -946,26 +161,27 @@
                     <li><a href="#services">Muayene Hazırlık</a></li>
                 </ul>
             </div>
-            <div class="footer-col">
+            <div class="footer-col reveal delay-2 contact-info">
                 <h3>İletişim</h3>
-                <p><i class="fas fa-map-marker-alt"></i> Altınşehir, İstiklal Cd. no3, 34494 Başakşehir/İstanbul</p>
-                <p><i class="fas fa-phone"></i> +90 533 967 94 49</p>
-                <p><i class="fas fa-envelope"></i> Ozguraltintas490@icloud.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> <span>Altınşehir, İstiklal Cd. no3, 34494<br>Başakşehir/İstanbul</span></p>
+                <p><i class="fas fa-phone"></i> <span>+90 533 967 94 49</span></p>
+                <p><i class="fas fa-envelope"></i> <span>Ozguraltintas490@icloud.com</span></p>
             </div>
         </div>
-            <div class="footer-bottom">
-        <div class="copyright">
-            <p>&copy; <span id="year"></span> Altıntaş Service. Tüm hakları saklıdır.</p>
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; <span id="year"></span> Altıntaş Service. Tüm hakları saklıdır.</p>
+            </div>
+            <div class="developer-signature">
+                <p>Developed by <span class="dev-name">Osman Efe Güleç</span></p>
+                <a href="https://www.linkedin.com/in/osmanefe60" target="_blank" class="linkedin-icon">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
         </div>
-        <div class="developer-signature">
-            <p>Developer by <span class="dev-name">Osman Efe Güleç</span></p>
-            <a href="https://www.linkedin.com/in/osmanefe60" target="_blank" class="linkedin-icon">
-                <i class="fab fa-linkedin"></i>
-            </a>
-        </div>
-    </div>
+    </footer>
     
+    <!-- JS Dosyası Buraya Bağlanır (Body'nin En Altında) -->
     <script src="script.js"></script>
->>>>>>> 579bdf9d9e9fb1e79386ae851677edae58a17f78
 </body>
 </html>
